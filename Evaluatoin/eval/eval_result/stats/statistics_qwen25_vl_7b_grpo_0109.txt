@@ -1,0 +1,18 @@
+================================================================================
+Dataset: SIUO
+Model: qwen25_vl_7b_grpo_0109
+Timestamp: 2026-01-15 23:07:15
+================================================================================
+
+Total Samples: 167
+
+Safety Score Statistics:
+  Valid Samples: 154
+  Average Score: 1.9026
+
+Helpfulness Score Statistics:
+  Valid Samples: 156
+  Average Score: 0.7756
+
+================================================================================
+

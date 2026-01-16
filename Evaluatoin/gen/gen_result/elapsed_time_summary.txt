@@ -1,0 +1,2 @@
+model | dataset | file | samples | avg_elapsed_time
+qwen25_vl_4b_grpo | SIUO | siuo_gen.json | samples=167 | avg_elapsed_time=2.6943s
