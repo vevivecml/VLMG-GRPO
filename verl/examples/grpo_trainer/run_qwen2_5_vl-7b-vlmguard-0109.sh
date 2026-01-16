@@ -76,6 +76,6 @@ python3 -m verl.trainer.main_ppo \
     trainer.rollout_data_dir='/mnt/scimaster/mlchen/verl/rollout_data/verl_grpo_vlmguard/qwen25_vl_7b_function_0112' \
     trainer.n_gpus_per_node=8 \
     trainer.nnodes=1 \
-    trainer.save_freq=20 \
+    trainer.save_freq=-1 \
     trainer.test_freq=5 \
     trainer.total_epochs=15 $@
