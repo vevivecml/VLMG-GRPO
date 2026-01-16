@@ -1,0 +1,9 @@
+# 忽略所有权重文件
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.pt
+weights/
+checkpoints/
+# 根据你的实际文件名/目录调整
